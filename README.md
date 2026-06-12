@@ -13,7 +13,6 @@ Hospitals face several operational challenges, including:
     
     Limited bed capacity.
     
-    
     Staff shortages and absenteeism.
     
     Variations in patient satisfaction.
