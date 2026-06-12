@@ -8,13 +8,19 @@ The project demonstrates SQL skills ranging from basic querying and data aggrega
 
 # 3. Business Problem
 Hospitals face several operational challenges, including:
-
-  Increasing patient demand.
-  Limited bed capacity.
-  Staff shortages and absenteeism.
-  Variations in patient satisfaction.
-  Resource allocation inefficiencies.
-  Workforce morale and retention concerns.
+  
+    Increasing patient demand.
+    
+    Limited bed capacity.
+    
+    
+    Staff shortages and absenteeism.
+    
+    Variations in patient satisfaction.
+    
+    Resource allocation inefficiencies.
+    
+    Workforce morale and retention concerns.
 
 # 4. Data Description
 The project uses four datasets representing patient, service, and workforce information.
