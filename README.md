@@ -21,50 +21,57 @@ The project uses four datasets representing patient, service, and workforce info
 ## 4.1 hospital_patients.csv
 Contains individual patient records.
 
-  name	 Patient name
+   1. name	 Patient name
   
-  age 	Patient age
+  2. age 	Patient age
   
-  arrival_date	 Admission date
+  3. arrival_date	 Admission date
   
-  departure_date	 Discharge date
+  4. departure_date	 Discharge date
   
-  service	  Hospital service/department
+  5. service	  Hospital service/department
   
-  satisfaction	Patient satisfaction score
+  6. satisfaction	Patient satisfaction score
 ## 4.2 hospital_service_weekly.csv
 Contains weekly operational metrics by service.
 
   
-  
-  week	Week number
-  month	Month
-  service	Hospital department
-  available_beds	Available beds
-  patients_request	Number of patient requests
-  patients_admitted	Patients admitted
-  patients_refused	Patients refused
-  patient_satisfaction	Average patient satisfaction
-  staff_morale	Staff morale score
-  event	Operational event ind
+  1. week	Week number
+  2. month	Month
+  3. service	Hospital department
+  4. available_beds	Available beds
+  5. patients_request	Number of patient requests
+  6. patients_admitted	Patients admitted
+  7. patients_refused	Patients refused
+  8. patient_satisfaction	Average patient satisfaction
+  9. staff_morale	Staff morale score
+  10 event	Operational event ind
 ## 4.3 hospital_staff.csv
 Contains staff information
 
-
-
-  staff_id	Unique staff identifier
-  staff_name	Staff name
-  role	Staff role
-  service	Assigned department
+  1. staff_id	  Unique staff identifier
+  
+  2. staff_id    Staff identifier
+   
+  3. staff_name	 Staff name
+   
+  4. role	     Staff role
+   
+  5. service	Assigned department
 ## 4.4 hospital_staff_schedule.csv
 Contains weekly attendance records.
 
-    week	Week number
-    staff_id	Staff identifier
-    staff_name	Staff name
-    role	Staff role
-    service	Department
-    present	Attendance status
+    1. week	Week number
+    
+    2. staff_id	Staff identifier
+    
+    3. staff_name	Staff name
+    
+    4. role	Staff role
+    
+    5. service	Department
+    
+    6. present	Attendance status
 
 # 5. Objectives and Research Questions
 ## 5.1 Project Objectives
