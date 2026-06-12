@@ -21,13 +21,16 @@ The project uses four datasets representing patient, service, and workforce info
 ## 4.1 hospital_patients.csv
 Contains individual patient records.
 
-
-
   name	 Patient name
+  
   age 	Patient age
+  
   arrival_date	 Admission date
+  
   departure_date	 Discharge date
+  
   service	  Hospital service/department
+  
   satisfaction	Patient satisfaction score
 ## 4.2 hospital_service_weekly.csv
 Contains weekly operational metrics by service.
