@@ -110,7 +110,10 @@ Contains weekly attendance records.
   19. How does patient demand change week-over-week?
   20. How does staff morale affect patient satisfaction?
 
-# 6. Data Analysis
+# 6. Methodology 
+# 6.1 Data cleaning
+I cleaned the data using power query in Excel the exported them to PosterSQL for Analysis
+# 6.2 Data Analysis
   1. How many patients visited the hospital?
   2. Which services receive the most patients?
   3. What is the average age of patients by service?
