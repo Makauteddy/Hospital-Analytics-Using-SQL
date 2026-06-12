@@ -111,9 +111,31 @@ Contains weekly attendance records.
   20. How does staff morale affect patient satisfaction?
 
 # 6. Methodology 
-# 6.1 Data cleaning
-The hospital datasets were cleaned and transformed using Power Query to ensure accuracy, consistency, and reliability before analysis. Data types were validated for all columns, including dates, numerical fields, and text fields, while missing values and duplicate records were identified and handled appropriately. Text fields such as service names, staff roles, and attendance statuses were standardized using functions like Trim, Clean, and Capitalize Each Word to eliminate inconsistencies. Finally, data quality checks were performed to verify record accuracy, validate relationships across datasets, and ensure the cleaned data was ready for SQL analysis, reporting, and dashboard development.
-# 6.2 Data Analysis
+## 6.1 Data cleaning
+Before conducting analysis, the hospital datasets were cleaned and transformed using Power Query to ensure data quality, consistency, and reliability. The data cleaning process focused on identifying and correcting missing values, duplicates, inconsistent formats, and data quality issues that could affect analytical results.
+## 6.2 Explaratory data analysis
+### 6.2.1 Total Patients
+<img width="316" height="89" alt="image" src="https://github.com/user-attachments/assets/5e1a16f5-1c5d-489f-a77b-93f3a5dbb1db" />
+<img width="159" height="71" alt="image" src="https://github.com/user-attachments/assets/b33b105e-2d5c-450a-a546-11023b11d344" />
+
+The processing of a total of 1,000 patients indicates that a significant volume of individuals have utilized hospital services
+### 6.2.2 Patients by service
+<img width="354" height="107" alt="image" src="https://github.com/user-attachments/assets/5cc2d4d9-debc-4784-a0c8-61905cddf4bd" />
+<img width="307" height="147" alt="image" src="https://github.com/user-attachments/assets/24f507cd-695b-4b3d-8b58-04e6e25e0523" />
+
+The data showing 263 patients in emergency, 254 in surgery, 242 in general medicine, and 241 in ICU indicates that a significant portion of patients across the dataset are distributed relatively evenly among these core departments, demonstrating balanced demand across the hospital's primary services.
+### 6.2.3 Average patients age
+<img width="457" height="60" alt="image" src="https://github.com/user-attachments/assets/2e5c6a5c-0724-4256-82ad-37aab84cb02a" />
+<img width="130" height="77" alt="image" src="https://github.com/user-attachments/assets/2ce01d86-cd77-48b2-85af-6ad58c339c8b" />
+
+The average patient age of 45.34 years indicates that the hospital primarily serves a middle-aged demographic, highlighting a need to align clinical resources and specialized care protocols with the medical requirements of this specific age group.
+### 6.2.4 Satisfaction distribution
+<img width="264" height="112" alt="image" src="https://github.com/user-attachments/assets/254a72cf-ad49-4a96-a5fd-0e6bd3ac360e" />
+<img width="235" height="189" alt="image" src="https://github.com/user-attachments/assets/970c554c-42db-488b-a47a-5d9f0d3351b9" />
+
+The satisfaction score distribution across these 40 patient records indicates that a significant portion of surveyed individuals reported high levels of appreciation for their care, highlighting strong operational performance while establishing a clear baseline for tracking overall patient experience.
+
+# 6.3 Data Analysis
   1. How many patients visited the hospital?
   2. Which services receive the most patients?
   3. What is the average age of patients by service?
