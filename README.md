@@ -90,11 +90,14 @@ Contains weekly attendance records.
       Identify operational bottlenecks and capacity challenges.
 ## 5.2 Research Questions
   1. How many patients visited the hospital?
+  2. 
 <img width="266" height="61" alt="image" src="https://github.com/user-attachments/assets/bb35f043-6cad-4084-b727-0489cf88d5dd" />
 <img width="111" height="71" alt="image" src="https://github.com/user-attachments/assets/4cc1089a-2c2f-4a94-9cb5-e2c147ede500" />
 
-The total count of 1,000 patients indicates that a significant volume of individuals visited the hospita
+The total count of 1,000 patients indicates that a significant volume of individuals visited the hospital
+
   2. Which services receive the most patients?
+
 <img width="429" height="119" alt="image" src="https://github.com/user-attachments/assets/9966620f-113a-4c48-bf24-cdb02c14a5d0" />
 <img width="308" height="150" alt="image" src="https://github.com/user-attachments/assets/ff66d79b-3eca-4181-86c7-9fadaee91b23" />
 
