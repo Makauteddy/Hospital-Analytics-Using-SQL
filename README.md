@@ -112,7 +112,7 @@ Contains weekly attendance records.
 
 # 6. Methodology 
 # 6.1 Data cleaning
-I cleaned the data using power query in Excel the exported them to PosterSQL for Analysis
+The hospital datasets were cleaned and transformed using Power Query to ensure accuracy, consistency, and reliability before analysis. Data types were validated for all columns, including dates, numerical fields, and text fields, while missing values and duplicate records were identified and handled appropriately. Text fields such as service names, staff roles, and attendance statuses were standardized using functions like Trim, Clean, and Capitalize Each Word to eliminate inconsistencies. Finally, data quality checks were performed to verify record accuracy, validate relationships across datasets, and ensure the cleaned data was ready for SQL analysis, reporting, and dashboard development.
 # 6.2 Data Analysis
   1. How many patients visited the hospital?
   2. Which services receive the most patients?
