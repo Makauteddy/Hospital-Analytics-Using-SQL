@@ -18,6 +18,7 @@ Hospitals face several operational challenges, including:
 
 # 4. Data Description
 The project uses four datasets representing patient, service, and workforce information.
+Link to the Dataset: https://www.kaggle.com/datasets/jaderz/hospital-beds-management
 ## 4.1 hospital_patients.csv
 Contains individual patient records.
 
@@ -82,6 +83,28 @@ Contains weekly attendance records.
       Investigate relationships between staffing and patient outcomes.
       Identify operational bottlenecks and capacity challenges.
 ## 5.2 Research Questions
+  1. How many patients visited the hospital?
+  2. Which services receive the most patients?
+  3. What is the average age of patients by service?
+  4. Which age groups utilize hospital services the most?
+  5. What is the average patient length of stay by service?
+  6. Which services have the highest patient demand?
+  7. Which services admit the most patients?
+  8. Which services refuse the most patients?
+  9. What is the hospital-wide admission rate?
+  10. What is the refusal rate by service?
+  11. Which services have the highest patient satisfaction?
+  12. Which services perform above the hospital average?
+  13. How do services rank based on patient satisfaction?
+  14. How many staff members work in each service?
+  15. What is the weekly staff attendance rate?
+  16. Which services are understaffed?
+  17. Does staff attendance impact patient satisfaction?
+  18. What are the top three busiest services?
+  19. How does patient demand change week-over-week?
+  20. How does staff morale affect patient satisfaction?
+
+# 6. Data Analysis
   1. How many patients visited the hospital?
   2. Which services receive the most patients?
   3. What is the average age of patients by service?
