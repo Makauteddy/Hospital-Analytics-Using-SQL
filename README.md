@@ -90,25 +90,35 @@ Contains weekly attendance records.
       Identify operational bottlenecks and capacity challenges.
 ## 5.2 Research Questions
   1. How many patients visited the hospital?
+<img width="266" height="61" alt="image" src="https://github.com/user-attachments/assets/bb35f043-6cad-4084-b727-0489cf88d5dd" />
+<img width="111" height="71" alt="image" src="https://github.com/user-attachments/assets/4cc1089a-2c2f-4a94-9cb5-e2c147ede500" />
+
+The total count of 1,000 patients indicates that a significant volume of individuals visited the hospita
   2. Which services receive the most patients?
+<img width="429" height="119" alt="image" src="https://github.com/user-attachments/assets/9966620f-113a-4c48-bf24-cdb02c14a5d0" />
+<img width="308" height="150" alt="image" src="https://github.com/user-attachments/assets/ff66d79b-3eca-4181-86c7-9fadaee91b23" />
+
+The count of 263 patients in emergency, followed closely by 254 in surgery, 242 in general medicine, and 241 in ICU indicates that emergency is the department receiving the most patients, demonstrating that acute care points drive the highest volume of admissions
+
   3. What is the average age of patients by service?
-  4. Which age groups utilize hospital services the most?
-  5. What is the average patient length of stay by service?
-  6. Which services have the highest patient demand?
-  7. Which services admit the most patients?
-  8. Which services refuse the most patients?
-  9. What is the hospital-wide admission rate?
-  10. What is the refusal rate by service?
-  11. Which services have the highest patient satisfaction?
-  12. Which services perform above the hospital average?
-  13. How do services rank based on patient satisfaction?
-  14. How many staff members work in each service?
-  15. What is the weekly staff attendance rate?
-  16. Which services are understaffed?
-  17. Does staff attendance impact patient satisfaction?
-  18. What are the top three busiest services?
-  19. How does patient demand change week-over-week?
-  20. How does staff morale affect patient satisfaction?
+    
+  5. Which age groups utilize hospital services the most?
+  6. What is the average patient length of stay by service?
+  7. Which services have the highest patient demand?
+  8. Which services admit the most patients?
+  9. Which services refuse the most patients?
+  10. What is the hospital-wide admission rate?
+  11. What is the refusal rate by service?
+  12. Which services have the highest patient satisfaction?
+  13. Which services perform above the hospital average?
+  14. How do services rank based on patient satisfaction?
+  15. How many staff members work in each service?
+  16. What is the weekly staff attendance rate?
+  17. Which services are understaffed?
+  18. Does staff attendance impact patient satisfaction?
+  19. What are the top three busiest services?
+  20. How does patient demand change week-over-week?
+  21. How does staff morale affect patient satisfaction?
 
 # 6. Methodology 
 ## 6.1 Data cleaning
