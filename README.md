@@ -8,6 +8,7 @@ The project demonstrates SQL skills ranging from basic querying and data aggrega
 
 # 3. Business Problem
 Hospitals face several operational challenges, including:
+
   Increasing patient demand.
   Limited bed capacity.
   Staff shortages and absenteeism.
@@ -19,6 +20,7 @@ Hospitals face several operational challenges, including:
 The project uses four datasets representing patient, service, and workforce information.
 ## 4.1 hospital_patients.csv
 Contains individual patient records.
+
   name	 Patient name
   age 	Patient age
   arrival_date	 Admission date
@@ -27,6 +29,7 @@ Contains individual patient records.
   satisfaction	Patient satisfaction score
 ## 4.2 hospital_service_weekly.csv
 Contains weekly operational metrics by service.
+
   week	Week number
   month	Month
   service	Hospital department
@@ -39,12 +42,14 @@ Contains weekly operational metrics by service.
   event	Operational event ind
 ## 4.3 hospital_staff.csv
 Contains staff information
+
   staff_id	Unique staff identifier
   staff_name	Staff name
   role	Staff role
   service	Assigned department
 ## 4.4 hospital_staff_schedule.csv
 Contains weekly attendance records.
+
     week	Week number
     staff_id	Staff identifier
     staff_name	Staff name
