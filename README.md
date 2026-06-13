@@ -200,13 +200,97 @@ The admission rate of 43% in image_de0c7e.png indicates that a significant porti
 The refusal rate data showing 80% in emergency, 45% in general medicine, 24% in surgery, and 17% in ICU in image_de017b.png indicates that the emergency department turns away the highest percentage of individuals, demonstrating that acute care entry points face the most severe misalignment between incoming patient volume and available clinical resource capacity.
 
 
-  13. Which services have the highest patient satisfaction?
-  14. Which services perform above the hospital average?
-  15. How do services rank based on patient satisfaction?
-  16. How many staff members work in each service?
-  17. What is the weekly staff attendance rate?
-  18. Which services are understaffed?
-  19. Does staff attendance impact patient satisfaction?
-  20. What are the top three busiest services?
-  21. How does patient demand change week-over-week?
-  22. How does staff morale affect patient satisfaction?
+  11. Which services have the highest patient satisfaction?
+<img width="596" height="98" alt="image" src="https://github.com/user-attachments/assets/cb539c38-68be-4bd3-9352-df1e29edc017" />
+<img width="364" height="146" alt="image" src="https://github.com/user-attachments/assets/3c940a9b-d5cb-43ff-88eb-36044074526d" />
+
+The average patient satisfaction scores of 81.62 in ICU, followed by 81.23 in general medicine, 79.27 in surgery, and 77.88 in emergency  indicates that the ICU department achieves the highest levels of patient appreciation, demonstrating that specialized critical care delivery aligns most effectively with expected quality standards
+  
+  12. Which services perform above the hospital average?
+<img width="595" height="203" alt="image" src="https://github.com/user-attachments/assets/a564241b-30a8-4ec6-870a-25b1f1ec4d9b" />
+<img width="361" height="90" alt="image" src="https://github.com/user-attachments/assets/f4885a61-f857-4f99-8f92-222120c51422" />
+
+The average patient satisfaction data showing 81.23 for general medicine and 81.62 for ICU  indicates that general_medicine and ICU are the specific departments performing above the hospital-wide average, demonstrating that these two services consistently exceed the baseline satisfaction
+
+
+  13. How do services rank based on patient satisfaction?
+  <img width="732" height="92" alt="image" src="https://github.com/user-attachments/assets/85fa7d0a-eff4-4031-85e3-044f48f1b09c" />
+  <img width="453" height="137" alt="image" src="https://github.com/user-attachments/assets/5ea12c2e-2ca1-491f-889b-007dac7ad315" />
+
+the hospital services rank from highest to lowest average patient satisfaction as follows:
+
+          ICU (Rank 1) – 81.62
+          
+          general_medicine (Rank 2) – 81.23
+          
+          surgery (Rank 3) – 79.27
+          
+          emergency (Rank 4) – 77.88
+
+This layout demonstrates that critical care and routine inpatient medicine achieve the highest satisfaction tiers, whereas high-volume admission points like the emergency department lag slightly behind.
+
+  14. How many staff members work in each service?
+<img width="337" height="101" alt="image" src="https://github.com/user-attachments/assets/a18e18d8-1277-4e74-a6f3-74ae73f528b3" />
+<img width="291" height="143" alt="image" src="https://github.com/user-attachments/assets/057c61d3-09b0-4ccd-8faa-bfc9285cc92e" />
+
+The distribution of total staff members across the hospital services is as follows:
+
+        Emergency: 2,028 staff members
+        
+        ICU: 1,768 staff members
+        
+        General Medicine: 1,456 staff members
+        
+        Surgery: 1,300 staff members
+
+  15. What is the weekly staff attendance rate?
+  <img width="780" height="97" alt="image" src="https://github.com/user-attachments/assets/58168fe0-ae20-413f-9a24-eb971a69ea5d" />
+  <img width="234" height="189" alt="image" src="https://github.com/user-attachments/assets/4f5261b2-5689-4e80-a96f-587842bb5038" />
+
+When accounting for the 35 weeks with active tracking records, the hospital maintains a robust average weekly staff attendance rate of 88.60% (59.63% across all 52 weeks)
+
+  16. Which services are understaffed?
+  <img width="628" height="198" alt="image" src="https://github.com/user-attachments/assets/6a46447f-8ad4-4243-a3ce-8b1083d5ac63" />
+  <img width="502" height="144" alt="image" src="https://github.com/user-attachments/assets/f26768ac-6945-4bf2-b3ac-9eef8604d569" />
+
+
+All four hospital services face staffing shortages, with the highest absolute shortages occurring in the high-volume care departments. The services rank by their workforce deficits as follows:
+
+    Emergency: Short 803 staff members (1,225 present vs. 2,028 scheduled)
+    
+    ICU: Short 705 staff members (1,063 present vs. 1,768 scheduled)
+    
+    General Medicine: Short 597 staff members (859 present vs. 1,456 scheduled)
+    
+    Surgery: Short 517 staff members (783 present vs. 1,300 scheduled)
+
+Proportionally, every single department is operating with roughly 40% of its scheduled workforce missing.
+
+
+  17. Does staff attendance impact patient satisfaction?
+  <img width="787" height="327" alt="image" src="https://github.com/user-attachments/assets/bff1452b-386f-4ca2-aaf5-36995ed73c39" />
+<img width="522" height="193" alt="image" src="https://github.com/user-attachments/assets/20b26272-3701-4776-9f9d-3b38af6503aa" />
+
+There is a clear positive correlation across all hospital departments showing that higher staff attendance directly drives increased patient satisfaction, with the Emergency department poised to benefit the most from improved attendance rates.
+
+  18. What are the top three busiest services?
+  <img width="624" height="213" alt="image" src="https://github.com/user-attachments/assets/918242ca-4557-4908-9bd8-b50b093872cd" />
+  <img width="310" height="121" alt="image" src="https://github.com/user-attachments/assets/26e8c85f-540f-4f70-afda-9660c44a8760" />
+
+  The top 3 busiest hospital services are emergency with 6,193 patients, general_medicine with 4,270 patients, and surgery with 2,241 patients.
+
+
+  19. How does patient demand change week-over-week?
+<img width="836" height="139" alt="image" src="https://github.com/user-attachments/assets/90ea2fec-ca15-45f5-82dd-ff6c150b509d" />
+<img width="543" height="187" alt="image" src="https://github.com/user-attachments/assets/90dbd1e0-f2ba-4fd9-bb65-0c54c71f3d8e" />
+
+Patient demand starts high and experiences major, isolated spikes—most notably in weeks 12 and 51—before stabilizing into smaller, flatter fluctuations during the middle of the year
+
+  20. How does staff morale affect patient satisfaction?
+<img width="527" height="119" alt="image" src="https://github.com/user-attachments/assets/753db875-c56b-41bf-bb53-799cb49ca08e" />
+<img width="413" height="153" alt="image" src="https://github.com/user-attachments/assets/9fe10610-9938-4810-b136-8d918395437e" />
+
+the data reveals a surprising inverse relationship between staff metrics and patient outlook across the hospital departments. Specifically, the ICU achieves the highest patient satisfaction score (81.62) despite suffering from the lowest staff morale (70.98), whereas the Emergency department experiences the exact opposite dynamic with the highest morale (73.56) but the lowest patient satisfaction (77.88).
+
+
+
