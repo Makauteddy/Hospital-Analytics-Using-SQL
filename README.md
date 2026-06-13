@@ -292,5 +292,39 @@ Patient demand starts high and experiences major, isolated spikes—most notably
 
 the data reveals a surprising inverse relationship between staff metrics and patient outlook across the hospital departments. Specifically, the ICU achieves the highest patient satisfaction score (81.62) despite suffering from the lowest staff morale (70.98), whereas the Emergency department experiences the exact opposite dynamic with the highest morale (73.56) but the lowest patient satisfaction (77.88).
 
+# 7. Findings
+
+1. A total of 1,000 patients visited the hospital, indicating a substantial volume of healthcare service utilization.
+2. The Emergency Department received the highest number of patients (263), making it the busiest service area in terms of patient visits.
+3. The average patient age across all services ranged between 44 and 46 years, showing that hospital services are primarily utilized by middle-aged adults.
+4. Senior citizens (346 patients) represented the largest age group utilizing hospital services, highlighting the growing demand for geriatric care.
+5. Surgery recorded the longest average length of stay (7.9 days), suggesting greater recovery and resource requirements compared to other departments.
+6. The Emergency Department experienced the highest patient demand with 6,193 requests, making it the primary pressure point for hospital operations.
+7. General Medicine admitted the highest number of patients (2,332), indicating significant inpatient care utilization.
+8. The Emergency Department also recorded the highest number of patient refusals (5,008), reflecting severe capacity constraints and resource limitations.
+9. The hospital achieved an overall admission rate of 43%, meaning less than half of patient requests resulted in admission.
+10. The Emergency Department's refusal rate of 80% was substantially higher than all other services, demonstrating a critical mismatch between demand and available capacity.
+11. ICU achieved the highest patient satisfaction score (81.62), followed closely by General Medicine (81.23), indicating strong patient experiences in these departments.
+12. Only ICU and General Medicine performed above the hospital-wide average patient satisfaction score.
+13. Patient satisfaction rankings were: ICU (1st), General Medicine (2nd), Surgery (3rd), and Emergency (4th).
+14. Staffing levels were highest in the Emergency Department (2,028 staff), followed by ICU (1,768), General Medicine (1,456), and Surgery (1,300).
+15. The hospital maintained a strong average weekly staff attendance rate of 88.6% during active reporting weeks.
+16. All departments experienced staffing shortages, with the largest deficit occurring in the Emergency Department, which was short by 803 staff members.
+17. Higher staff attendance was associated with improved patient satisfaction, suggesting that workforce availability positively influences service quality.
+18. The three busiest services based on patient demand were Emergency (6,193), General Medicine (4,270), and Surgery (2,241).
+19. Patient demand fluctuated throughout the year, with notable spikes occurring during Weeks 12 and 51, indicating periods of unusually high service pressure.
+20. Staff morale and patient satisfaction did not show a direct positive relationship, as ICU achieved the highest patient satisfaction despite having the lowest staff morale, while Emergency reported the highest morale but the lowest patient satisfaction.
+
+# 8. Recommendations
+
+1. Expand Emergency Department Capacity – Increase bed availability, staffing, and resources in the Emergency Department to address the extremely high patient demand and 80% refusal rate.
+2. Address Staffing Shortages – Recruit and retain additional healthcare workers, particularly in Emergency and ICU services, to reduce workforce gaps and maintain service quality.
+3. Improve Patient Flow Management – Streamline admission, triage, and discharge processes to reduce waiting times, improve efficiency, and enhance patient satisfaction.
+4. Prepare for Peak Demand Periods – Develop contingency staffing and resource allocation plans for high-demand weeks to prevent overcrowding and service disruptions.
+5. Leverage High-Performing Departments – Identify and replicate the patient care practices used in ICU and General Medicine, which achieved the highest satisfaction scores.
+6. Strengthen Geriatric Care Services – Allocate more resources and specialized programs for senior patients, who represent the largest proportion of hospital service users.
+7. Enhance Staff Attendance and Workforce Planning – Implement scheduling optimization and employee wellness initiatives to maintain high attendance levels and improve patient outcomes.
+8. Monitor Key Performance Metrics Continuously – Use dashboards to track patient demand, admissions, refusals, bed utilization, staffing levels, and patient satisfaction in real time.
+9. Investigate Drivers of Patient Satisfaction – Conduct further analysis of patient feedback, service delivery processes, and staff performance to improve satisfaction in lower-performing departments, particularly Emergency services.
 
 
